@@ -6,9 +6,9 @@ Rubido is a little chinese checkers or solitaire game with four difficulties.
 ## Screenshots
 The browser build, at twice the game's own 128x128:
 
-| Title screen | In game |
-| --- | --- |
-| ![Rubido title screen](metadata/screenshots/title.png) | ![Rubido in game](metadata/screenshots/ingame.png) |
+| Title screen | In game | Box art |
+| --- | --- | --- |
+| ![Rubido title screen](metadata/screenshots/title.png) | ![Rubido in game](metadata/screenshots/ingame.png) | <img src="metadata/boxart.png" alt="Rubido box art" width="256"> |
 
 ## Playing the Game:
 The aim of the game in chinese checkers is to select a (white) peg on the board and jump over another (white) peg to land on an empty (black) spot. When doing this the peg you jumped over will be removed from the board.
