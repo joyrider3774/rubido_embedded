@@ -8,5 +8,11 @@
   "license": "MIT",
   "url": "https://github.com/joyrider3774/rubido_embedded",
   "sourceUrl": "https://github.com/joyrider3774/rubido_embedded",
-  "sdcard": "sdcard"
+  "sdcard": "sdcard",
+  "buttons": [
+    {"control": "D-pad", "action": "Move peg selector"},
+    {"control": "A", "action": "Confirm / select peg"},
+    {"control": "B", "action": "Title screen"},
+    {"control": "Hold START", "action": "Back to game menu"}
+  ]
 }
