@@ -10,6 +10,11 @@ The browser build, at twice the game's own 128x128:
 | --- | --- | --- |
 | ![Rubido title screen](metadata/screenshots/title.png) | ![Rubido in game](metadata/screenshots/ingame.png) | <img src="metadata/boxart.png" alt="Rubido box art" width="256"> |
 
+## Gameplay video
+[metadata/video/gameplay.mp4](metadata/video/gameplay.mp4) shows the first 12 jumps of a game on Very Easy, with sound. It was recorded
+from the [Mote port](https://github.com/joyrider3774/mote_games/tree/master/rubido) of Rubido for the Thumby Color, in
+Mote Studio's emulator, at 512x512 (four times the game's 128x128).
+
 ## Playing the Game:
 The aim of the game in chinese checkers is to select a (white) peg on the board and jump over another (white) peg to land on an empty (black) spot. When doing this the peg you jumped over will be removed from the board.
 You need to play the game in such a way that only one peg remains on the board at the end. Depending on the difficulty you had chosen this can be either (only) in the middle of the board or anywhere on the board.
